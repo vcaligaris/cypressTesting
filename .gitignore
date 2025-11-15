@@ -1,0 +1,45 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Cypress output
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Cypress caches
+.cache/
+.cypress-cache/
+CypressCache/
+
+# Environment files
+cypress.env.json
+.env
+.env.local
+.env.*.local
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+build/

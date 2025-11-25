@@ -23,3 +23,12 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+
+Cypress.Commands.add("createPost", (title, body, userId = 1) => {
+  return cy.request("POST", "/posts", { title, body, userId });
+});
+
+Cypress.Commands.add("deletePost", (id) => {
+  return cy.request("DELETE", `/posts/${id}`);
+});
